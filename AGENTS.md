@@ -84,10 +84,11 @@ DEGIRO están bajo la cuenta "Interactive Brokers" (se traspasó el 2026-09-01).
 - No cambiar datos de Ghostfolio sin el OK de Ferran. Ferran permite usar la app vía navegador.
 - Recetas, Flex & Fit y Home Assistant son otros proyectos; aquí solo importa que comparten el proxy del puerto 80.
 
-## Estado actual (2026-11-27)
+## Estado actual (2026-12-16)
 
 - Funciona: Ghostfolio con la imagen del fork, arranque automático, proxy en el 80, acceso por Tailscale, backup semanal a Drive (último: 2026-11-22).
-- Datos al día hasta el 2026-11-24 (compras de VT de noviembre añadidas, efectivo IBKR actualizado, DEGIRO cuadrado).
+- Datos IBKR al día hasta el 2026-12-16 (compra de VT del 15-dic añadida, efectivo IBKR actualizado); DEGIRO cuadrado a 2026-11-24.
+- Conector de IBKR de Claude: posiciones y saldos funcionan; la lista de operaciones daba error (2026-12-16). Para cuadrar, comparar posiciones y pedir captura de "Trades" de la app.
 - Main incluye PR #1 (Net Worth), PR #3 (mover mes sin duplicar, redacción en API) y PR #4 (impuesto con mes de pago).
 - La app de recetas (8080) no arranca sola tras reiniciar el Mac.
 - rclone usa el cliente compartido de Google, que puede dejar de funcionar en 2026.
@@ -125,3 +126,4 @@ DEGIRO están bajo la cuenta "Interactive Brokers" (se traspasó el 2026-09-01).
 - 2026-11-24: proxy en el puerto 80 (`/portfolio`, recetas, fitness, HA); revisión de VT y alta de compras de noviembre.
 - 2026-11-26: PR #2 (CLAUDE.md), PR #3 mergeado (mover mes, redacción), PR #4 abierto (impuesto con mes de pago).
 - 2026-11-27: AGENTS.md como fuente única de contexto.
+- 2026-12-16: cuadre IBKR con el conector; añadida la compra de 30 VT del 15-dic y efectivo IBKR del 16-dic.
